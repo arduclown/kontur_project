@@ -1,0 +1,20 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="Sokoban.UI.StatsView">
+    <DockPanel Margin="16">
+        <StackPanel DockPanel.Dock="Top" Orientation="Horizontal" Spacing="10">
+            <Button x:Name="BackButton" Content="← Назад" />
+            <TextBlock FontSize="22" Text="Статистика" VerticalAlignment="Center"/>
+        </StackPanel>
+
+        <ListBox x:Name="List" Margin="0,12,0,0">
+            <ListBox.ItemTemplate>
+                <DataTemplate>
+                    <Border Padding="10" Margin="0,0,0,8" CornerRadius="8" Background="#222">
+                        <TextBlock Foreground="Lime" Text="{Binding Line}" />
+                    </Border>
+                </DataTemplate>
+            </ListBox.ItemTemplate>
+        </ListBox>
+    </DockPanel>
+</UserControl>
